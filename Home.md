@@ -6,3 +6,4 @@ Common problems I solved while working on this project:
 * Scaffolding a new project with Vite, ESLint, TS, and Prettier
 * Setting up a dev container
 * Automatically deploying to a host (Cloudflare in my case)
+* Writing tests that are actually useful and improve confidence that nothing broke
