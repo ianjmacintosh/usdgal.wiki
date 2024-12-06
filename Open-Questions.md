@@ -4,3 +4,4 @@
 * How do I know the refactors that I'm making aren't stupid? Can I statically check my code quality? Can AI help with this?
 * What parts of my tests are Jest and what parts are Testing Library?
 * Really nail down understanding of dependencies vs dev dependencies
+* How should I handle maintaining state within a component without relying on the consumer passing an onChange event that gets into the details?
