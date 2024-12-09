@@ -5,3 +5,4 @@
 * What parts of my tests are Jest and what parts are Testing Library?
 * Really nail down understanding of dependencies vs dev dependencies
 * How should I handle maintaining state within a component without relying on the consumer passing an onChange event that gets into the details?
+* Where should I define types?
